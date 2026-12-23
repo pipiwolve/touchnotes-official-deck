@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "asset_count": 16,
+  "assets": [
+    {
+      "file": "assets/logos/dumate-logo-rgb-white-447x126.png",
+      "format": "png",
+      "width": 447,
+      "height": 126,
+      "bytes": 41839,
+      "sha256": "17b8ca1d68a8bf7376418a203a269a6d373641277e730d86dad998b6e27cfb6c",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 1,
+          "alt": "百度搭子",
+          "line": 550
+        },
+        {
+          "slide": 2,
+          "alt": "百度搭子",
+          "line": 562
+        },
+        {
+          "slide": 3,
+          "alt": "百度搭子",
+          "line": 579
+        },
+        {
+          "slide": 4,
+          "alt": "百度搭子",
+          "line": 596
+        },
+        {
+          "slide": 5,
+          "alt": "百度搭子",
+          "line": 613
+        },
+        {
+          "slide": 6,
+          "alt": "百度搭子",
+          "line": 637
+        },
+        {
+          "slide": 7,
+          "alt": "百度搭子",
+          "line": 653
+        },
+        {
+          "slide": 8,
+          "alt": "百度搭子",
+          "line": 671
+        },
+        {
+          "slide": 9,
+          "alt": "百度搭子",
+          "line": 697
+        },
+        {
+          "slide": 10,
+          "alt": "百度搭子",
+          "line": 727
+        },
+        {
+          "slide": 11,
+          "alt": "百度搭子",
+          "line": 743
+        },
+        {
+          "slide": 12,
+          "alt": "百度搭子",
+          "line": 760
+        },
+        {
+          "slide": 13,
+          "alt": "百度搭子",
+          "line": 778
+        },
+        {
+          "slide": 14,
+          "alt": "百度搭子",
+          "line": 795
+        },
+        {
+          "slide": 15,
+          "alt": "百度搭子",
+          "line": 810
+        },
+        {
+          "slide": 16,
+          "alt": "百度搭子",
+          "line": 824
+        },
+        {
+          "slide": 17,
+          "alt": "百度搭子",
+          "line": 853
+        },
+        {
+          "slide": 18,
+          "alt": "百度搭子",
+          "line": 871
+        },
+        {
+          "slide": 19,
+          "alt": "百度搭子",
+          "line": 897
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/logos/baidu-cloud-logo-rgba-408x103.png",
+      "format": "png",
+      "width": 408,
+      "height": 103,
+      "bytes": 15485,
+      "sha256": "e091222b557d2d9690e56f980620bf3ac5bfeb4399977fbf36fa5e063390ac50",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 1,
+          "alt": "百度智能云",
+          "line": 550
+        },
+        {
+          "slide": 2,
+          "alt": "百度智能云",
+          "line": 562
+        },
+        {
+          "slide": 3,
+          "alt": "百度智能云",
+          "line": 579
+        },
+        {
+          "slide": 4,
+          "alt": "百度智能云",
+          "line": 596
+        },
+        {
+          "slide": 5,
+          "alt": "百度智能云",
+          "line": 613
+        },
+        {
+          "slide": 6,
+          "alt": "百度智能云",
+          "line": 637
+        },
+        {
+          "slide": 7,
+          "alt": "百度智能云",
+          "line": 653
+        },
+        {
+          "slide": 8,
+          "alt": "百度智能云",
+          "line": 671
+        },
+        {
+          "slide": 9,
+          "alt": "百度智能云",
+          "line": 697
+        },
+        {
+          "slide": 10,
+          "alt": "百度智能云",
+          "line": 727
+        },
+        {
+          "slide": 11,
+          "alt": "百度智能云",
+          "line": 743
+        },
+        {
+          "slide": 12,
+          "alt": "百度智能云",
+          "line": 760
+        },
+        {
+          "slide": 13,
+          "alt": "百度智能云",
+          "line": 778
+        },
+        {
+          "slide": 14,
+          "alt": "百度智能云",
+          "line": 795
+        },
+        {
+          "slide": 15,
+          "alt": "百度智能云",
+          "line": 810
+        },
+        {
+          "slide": 16,
+          "alt": "百度智能云",
+          "line": 824
+        },
+        {
+          "slide": 17,
+          "alt": "百度智能云",
+          "line": 853
+        },
+        {
+          "slide": 18,
+          "alt": "百度智能云",
+          "line": 871
+        },
+        {
+          "slide": 19,
+          "alt": "百度智能云",
+          "line": 897
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/official/dumate-product-overview.jpg",
+      "format": "jpeg",
+      "width": 1600,
+      "height": 895,
+      "bytes": 295546,
+      "sha256": "91a9629f7828d528e151a70b58585cef55d79f157d9bc068f6c43b3ea36ae88f",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 2,
+          "alt": "DuMate 产品功能全景",
+          "line": 572
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/official/dumate-agent-api-intro.jpg",
+      "format": "jpeg",
+      "width": 1600,
+      "height": 890,
+      "bytes": 230283,
+      "sha256": "f2483ef1fa8129f233d052e7c83d70ab5a785953217cd9b9bb261a2f7a803e50",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 3,
+          "alt": "Agent API 产品介绍",
+          "line": 589
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/official/dumate-certifications-and-media.jpg",
+      "format": "jpeg",
+      "width": 1600,
+      "height": 897,
+      "bytes": 288137,
+      "sha256": "04f7628c3a622a3f9b1d76732efa35dda32fa9a9989439ea80f5970a7f404f08",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 4,
+          "alt": "DuMate 权威认证与报道",
+          "line": 606
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/official/dumate-plugin-youdao-connector.png",
+      "format": "png",
+      "width": 2000,
+      "height": 1235,
+      "bytes": 788192,
+      "sha256": "498e3077c09e7f810d3c6ee838bdc49fbffe8e4e77d64569e817ea7d0d74792e",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 7,
+          "alt": "DuMate 官方插件页，红框标注有道云笔记连接器",
+          "line": 658
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/mvp/cross-note-diagnosis-desktop.png",
+      "format": "png",
+      "width": 2560,
+      "height": 1600,
+      "bytes": 505632,
+      "sha256": "e46654dc30e2ee66589873ae994e1077b0d1005f0356a3922428d31735e7531f",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 14,
+          "alt": "跨笔记知识诊断桌面实拍",
+          "line": 800
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/mvp/cross-note-diagnosis-mobile.png",
+      "format": "png",
+      "width": 780,
+      "height": 1688,
+      "bytes": 224715,
+      "sha256": "5390a4d597cb6660496de92d6f1f8d93b9a350dc178a344036bad7d07e3972e4",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 14,
+          "alt": "跨笔记知识诊断手机实拍",
+          "line": 800
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/mvp/error-practice-and-grading-desktop.png",
+      "format": "png",
+      "width": 2560,
+      "height": 1600,
+      "bytes": 526677,
+      "sha256": "5d137d6e741be36b4834e461ab7bff73288bf3ad40d4ad1ee7e04496471c72b4",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 14,
+          "alt": "错题出题与批改桌面实拍",
+          "line": 801
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/mvp/error-practice-and-grading-mobile.png",
+      "format": "png",
+      "width": 780,
+      "height": 1688,
+      "bytes": 229473,
+      "sha256": "e18504241161d2ecf28e71dfef2438156e98c8dcdd8045b863d9df326952dbb7",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 14,
+          "alt": "错题出题与批改手机实拍",
+          "line": 801
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/mvp/research-assistant-desktop.png",
+      "format": "png",
+      "width": 2560,
+      "height": 1600,
+      "bytes": 559390,
+      "sha256": "d408f6de5783ab36d3fe91d391655db5f92562c872220b99b05157b4cac60c5d",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 14,
+          "alt": "课题研究助手桌面实拍",
+          "line": 802
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/mvp/research-assistant-mobile.png",
+      "format": "png",
+      "width": 780,
+      "height": 1688,
+      "bytes": 237522,
+      "sha256": "599149092255c427f79adb681342c09c6827d6023843989254189536f4b4f705",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 14,
+          "alt": "课题研究助手手机实拍",
+          "line": 802
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/mvp/data-experiment-analysis-desktop.png",
+      "format": "png",
+      "width": 2560,
+      "height": 1600,
+      "bytes": 524025,
+      "sha256": "1ca75bcd538928a7002ca3ef20327eb784b8aaea1b811751ecd01c1455fb1997",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 15,
+          "alt": "数据与实验分析桌面实拍",
+          "line": 815
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/mvp/data-experiment-analysis-mobile.png",
+      "format": "png",
+      "width": 780,
+      "height": 1688,
+      "bytes": 228654,
+      "sha256": "f06717e45af59bdcd7ac2899d30fa3c31453576f76a7ff2c6abacad4d1abecc3",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 15,
+          "alt": "数据与实验分析手机实拍",
+          "line": 815
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/mvp/exam-sprint-adaptive-desktop.png",
+      "format": "png",
+      "width": 2560,
+      "height": 1600,
+      "bytes": 530692,
+      "sha256": "5a17b64c113ebe0d822e657571a4e447bab87e670f09c9c05f79dae5ffe41284",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 15,
+          "alt": "考试冲刺自适应桌面实拍",
+          "line": 816
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    },
+    {
+      "file": "assets/mvp/exam-sprint-adaptive-mobile.png",
+      "format": "png",
+      "width": 780,
+      "height": 1688,
+      "bytes": 224461,
+      "sha256": "8980706a2ac3b2c23bb3d8dc8af4068b0c98721194f5af3e9c557902662e1748",
+      "source_deck": "touchnotes-agentapi-final-20261222.html",
+      "source_usage": [
+        {
+          "slide": 15,
+          "alt": "考试冲刺自适应手机实拍",
+          "line": 816
+        }
+      ],
+      "provenance": "Extracted losslessly from the supplied final deck; not an independent trademark grant."
+    }
+  ]
+}

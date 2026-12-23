@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>官方展示素材与 Logo 案例库</title>
+<style>
+:root{--ink:#14213d;--muted:#667085;--blue:#2457d6;--line:#e3e8f0;--soft:#f2f6ff}*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}main{max-width:1240px;margin:auto;padding:56px 32px 80px}h1,h2,h3,p{margin:0}h1{font-size:42px;line-height:1.25;letter-spacing:-1px}h2{font-size:28px;margin:56px 0 20px;padding-top:20px;border-top:2px solid var(--ink)}h3{font-size:20px}.lead{max-width:850px;margin-top:14px;color:var(--muted);font-size:18px}.notice{margin-top:24px;padding:16px 20px;background:var(--soft);border-left:3px solid var(--blue)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.card{background:#fff;border:1px solid var(--line);padding:24px;min-width:0}.preview{display:grid;place-items:center;height:190px;margin:18px 0;background:#fff;border:1px solid var(--line);overflow:hidden}.preview img{display:block;max-width:88%;max-height:88%;object-fit:contain}.preview.shot{height:280px}.meta{color:var(--muted);font-size:14px;overflow-wrap:anywhere}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.usage{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}.lockup{display:flex;align-items:center;gap:28px;width:100%;justify-content:center}.lockup .dumate{width:214px}.lockup .cloud{width:178px}.lockup span{color:#a0a8b6;font-size:26px}.running{display:flex;align-items:center;justify-content:space-between;width:100%;padding:0 20px}.running .dumate{width:126px}.running .cloud{width:116px}.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}.rule{padding-top:14px;border-top:2px solid var(--blue)}.rule p{margin-top:6px;color:var(--muted);font-size:14px}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.three .preview{height:210px}.small{font-size:13px;color:var(--muted);margin-top:18px}code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;overflow-wrap:anywhere}@media(max-width:800px){main{padding:32px 18px}.grid,.three{grid-template-columns:1fr}.lockup{gap:16px}.lockup .dumate{width:160px}.lockup .cloud{width:132px}.rules{grid-template-columns:1fr}h1{font-size:32px}}
+</style>
+</head>
+<body><main>
+<h1>官方展示素材与 Logo 案例库</h1>
+<p class="lead">从 <code>touchnotes-agentapi-final-20261222.html</code> 无损提取的 16 份独立素材。尺寸、页码用途和 SHA-256 见 <a href="assets/manifest.json">assets/manifest.json</a>。</p>
+<p class="notice">本库用于当前合作方案的设计复用，不构成商标授权。对外发布前确认品牌方最新规范与素材使用权限。源稿未包含享做笔记 Logo，本库不补画或伪造。</p>
+
+<h2>Logo 源文件</h2>
+<div class="grid">
+  <article class="card"><h3>百度搭子 · 横向组合标</h3><div class="preview"><img src="assets/logos/dumate-logo-rgb-white-447x126.png" alt="百度搭子 Logo"></div><p class="meta">447 × 126 px · PNG · RGB 白底<br><code>assets/logos/dumate-logo-rgb-white-447x126.png</code></p><p class="usage"><a href="assets/logos/dumate-logo-rgb-white-447x126.png" download>下载源文件</a><br>仅放白色或接近白色的底面。白底不是透明通道，不要直接放深色背景。</p></article>
+  <article class="card"><h3>百度智能云 · 横向组合标</h3><div class="preview"><img src="assets/logos/baidu-cloud-logo-rgba-408x103.png" alt="百度智能云 Logo"></div><p class="meta">408 × 103 px · PNG · RGBA 透明底<br><code>assets/logos/baidu-cloud-logo-rgba-408x103.png</code></p><p class="usage"><a href="assets/logos/baidu-cloud-logo-rgba-408x103.png" download>下载源文件</a><br>按原始宽高比缩放；深色或复杂背景需先取得品牌方对应版本。</p></article>
+</div>
+<div class="rules"><div class="rule"><h3>保持比例</h3><p>只设置 CSS 宽度，高度使用 <code>auto</code>，不拉伸、不压扁。</p></div><div class="rule"><h3>保留完整组合</h3><p>不拆图标与文字，不裁切，不重新排版或改色。</p></div><div class="rule"><h3>先确认底面</h3><p>DuMate 当前文件为白底。需要透明或反白版本时向品牌方索取。</p></div></div>
+
+<h2>Logo 使用案例</h2>
+<div class="grid">
+  <article class="card"><h3>封面联合品牌</h3><div class="preview"><div class="lockup"><img class="dumate" src="assets/logos/dumate-logo-rgb-white-447x126.png" alt="百度搭子"><span>×</span><img class="cloud" src="assets/logos/baidu-cloud-logo-rgba-408x103.png" alt="百度智能云"></div></div><p class="usage">DuMate 214 px、智能云 178 px，间距 28 px。封面左边距 84 px，顶部 42 px。</p></article>
+  <article class="card"><h3>内页双侧页眉</h3><div class="preview"><div class="running"><img class="dumate" src="assets/logos/dumate-logo-rgb-white-447x126.png" alt="百度搭子"><img class="cloud" src="assets/logos/baidu-cloud-logo-rgba-408x103.png" alt="百度智能云"></div></div><p class="usage">DuMate 126 px、智能云 116 px。页眉距离左右各 72 px，顶部 20 px。中间可放章节名。</p></article>
+</div>
+
+<h2>官方产品与连接器素材</h2>
+<div class="grid">
+  <article class="card"><h3>DuMate 产品功能全景</h3><div class="preview shot"><img src="assets/official/dumate-product-overview.jpg" alt="DuMate 产品功能全景"></div><p class="meta">1600 × 895 px · JPEG · 源稿第 2 页<br><a href="assets/official/dumate-product-overview.jpg" download>下载素材</a></p></article>
+  <article class="card"><h3>Agent API 产品介绍</h3><div class="preview shot"><img src="assets/official/dumate-agent-api-intro.jpg" alt="Agent API 产品介绍"></div><p class="meta">1600 × 890 px · JPEG · 源稿第 3 页<br><a href="assets/official/dumate-agent-api-intro.jpg" download>下载素材</a></p></article>
+  <article class="card"><h3>权威认证与报道</h3><div class="preview shot"><img src="assets/official/dumate-certifications-and-media.jpg" alt="DuMate 权威认证与报道"></div><p class="meta">1600 × 897 px · JPEG · 源稿第 4 页<br><a href="assets/official/dumate-certifications-and-media.jpg" download>下载素材</a></p></article>
+  <article class="card"><h3>官方插件页与有道云连接器</h3><div class="preview shot"><img src="assets/official/dumate-plugin-youdao-connector.png" alt="DuMate 官方插件页与有道云连接器"></div><p class="meta">2000 × 1235 px · PNG · 源稿第 7 页<br><a href="assets/official/dumate-plugin-youdao-connector.png" download>下载素材</a></p><p class="usage">只能作为官方产品形态示例，不能据此宣称享做已接入。</p></article>
+</div>
+
+<h2>本地 MVP 桌面与手机素材</h2>
+<p class="lead">以下图片全部属于本地产品模拟，不是线上服务或真实客户数据实测。复用时必须保留模拟属性说明。</p>
+<div class="grid three">
+  <article class="card"><h3>跨笔记知识诊断</h3><div class="preview"><img src="assets/mvp/cross-note-diagnosis-desktop.png" alt="跨笔记知识诊断桌面模拟"></div><p class="meta"><a href="assets/mvp/cross-note-diagnosis-desktop.png" download>桌面 2560 × 1600</a> · <a href="assets/mvp/cross-note-diagnosis-mobile.png" download>手机 780 × 1688</a></p></article>
+  <article class="card"><h3>错题出题与批改</h3><div class="preview"><img src="assets/mvp/error-practice-and-grading-desktop.png" alt="错题出题与批改桌面模拟"></div><p class="meta"><a href="assets/mvp/error-practice-and-grading-desktop.png" download>桌面 2560 × 1600</a> · <a href="assets/mvp/error-practice-and-grading-mobile.png" download>手机 780 × 1688</a></p></article>
+  <article class="card"><h3>课题研究助手</h3><div class="preview"><img src="assets/mvp/research-assistant-desktop.png" alt="课题研究助手桌面模拟"></div><p class="meta"><a href="assets/mvp/research-assistant-desktop.png" download>桌面 2560 × 1600</a> · <a href="assets/mvp/research-assistant-mobile.png" download>手机 780 × 1688</a></p></article>
+  <article class="card"><h3>数据与实验分析</h3><div class="preview"><img src="assets/mvp/data-experiment-analysis-desktop.png" alt="数据与实验分析桌面模拟"></div><p class="meta"><a href="assets/mvp/data-experiment-analysis-desktop.png" download>桌面 2560 × 1600</a> · <a href="assets/mvp/data-experiment-analysis-mobile.png" download>手机 780 × 1688</a></p></article>
+  <article class="card"><h3>考试冲刺自适应</h3><div class="preview"><img src="assets/mvp/exam-sprint-adaptive-desktop.png" alt="考试冲刺自适应桌面模拟"></div><p class="meta"><a href="assets/mvp/exam-sprint-adaptive-desktop.png" download>桌面 2560 × 1600</a> · <a href="assets/mvp/exam-sprint-adaptive-mobile.png" download>手机 780 × 1688</a></p></article>
+</div>
+<p class="small">设计库版本：1.0 · 整理日期：2026-12-23 · 图片保持原始编码，未重新压缩。</p>
+</main></body></html>

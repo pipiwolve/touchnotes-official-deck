@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>官方方案展示 · HTML Deck Starter</title>
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<main class="deck" aria-label="方案演示文稿">
+  <div class="stage" id="stage">
+    <section class="slide cover on" aria-label="第 1 页">
+      <div class="cover-brands"><img class="dumate" src="assets/logos/dumate-logo-rgb-white-447x126.png" alt="百度搭子"><span>×</span><img class="cloud" src="assets/logos/baidu-cloud-logo-rgba-408x103.png" alt="百度智能云"></div>
+      <div class="cover-main">
+        <p class="cover-product">产品或合作方 × 项目名称</p>
+        <h1>从业务问题，<br>到可验收方案</h1>
+        <p class="cover-sub">用一句话说明目标用户、核心路径和本次评审需要确认的结果</p>
+        <div class="cover-rule"></div>
+      </div>
+      <p class="cover-date">YYYY 年 MM 月 · 方案评审</p>
+      <div class="foot"><span>方向键翻页</span><span>1 / 7</span></div>
+    </section>
+
+    <section class="slide" aria-label="第 2 页">
+      <header class="running"><img class="brand-dumate" src="assets/logos/dumate-logo-rgb-white-447x126.png" alt="百度搭子"><div class="running-right"><span>产品能力</span><img src="assets/logos/baidu-cloud-logo-rgba-408x103.png" alt="百度智能云"></div></header>
+      <h2>用产品证据说明现有能力</h2>
+      <p class="subtitle">左侧只保留三项结论，右侧放官方产品素材。</p>
+      <div class="split">
+        <div class="point-list">
+          <div class="point"><h3>第一项能力</h3><p>说明它解决什么问题，不写宣传口号。</p></div>
+          <div class="point"><h3>第二项能力</h3><p>说明与本次合作的关系和使用边界。</p></div>
+          <div class="point"><h3>第三项能力</h3><p>有数字时注明来源、日期和统计口径。</p></div>
+        </div>
+        <figure>
+          <div class="proof-shot"><img src="assets/official/dumate-product-overview.jpg" alt="DuMate 产品功能全景"></div>
+          <figcaption class="caption">素材示例：DuMate 产品功能全景。复用时替换为当前项目的官方素材。</figcaption>
+        </figure>
+      </div>
+      <div class="foot"><span>方案评审 · 接入要求</span><span>2 / 7</span></div>
+    </section>
+
+    <section class="slide" aria-label="第 3 页">
+      <header class="running"><img class="brand-dumate" src="assets/logos/dumate-logo-rgb-white-447x126.png" alt="百度搭子"><div class="running-right"><span>合作路径</span><img src="assets/logos/baidu-cloud-logo-rgba-408x103.png" alt="百度智能云"></div></header>
+      <h2>先验证标准链路，再扩展深度能力</h2>
+      <p class="subtitle">两阶段内容必须体现先后关系，不把规划写成已交付。</p>
+      <div class="phase-grid">
+        <div class="phase active"><span class="eyebrow">一期 · 当前评审范围</span><h3>验证最小完整闭环</h3><p>列出输入、处理方、输出和用户确认动作。范围控制在本次能够验收的事项。</p><div class="phase-output">阶段目标：链路可用，输出可编辑，双方验收口径一致。</div></div>
+        <div class="phase"><span class="eyebrow">二期 · 后续规划</span><h3>在一期结果上扩展</h3><p>只写依赖一期结论的扩展方向，并注明账号、权限、商务和排期仍待确认。</p><div class="phase-output">阶段目标：形成产品闭环，再确认规模化条件。</div></div>
+      </div>
+      <div class="summary"><strong>范围边界：</strong>明确本批不做什么，避免评审后双方对交付范围产生不同理解。</div>
+      <div class="foot"><span>方案评审 · 接入要求</span><span>3 / 7</span></div>
+    </section>
+
+    <section class="slide" aria-label="第 4 页">
+      <header class="running"><img class="brand-dumate" src="assets/logos/dumate-logo-rgb-white-447x126.png" alt="百度搭子"><div class="running-right"><span>首批场景</span><img src="assets/logos/baidu-cloud-logo-rgba-408x103.png" alt="百度智能云"></div></header>
+      <h2>首批场景只保留可交付结果</h2>
+      <p class="subtitle">每个场景都写清用户输入、系统处理和结构化交付物。</p>
+      <div class="card-grid">
+        <div class="card"><h3>场景一</h3><p>说明目标用户和输入范围，以及不重复建设的现有能力。</p><strong>交付：可编辑结构、原文定位</strong></div>
+        <div class="card"><h3>场景二</h3><p>说明去重、引用、异常处理和用户确认方式。</p><strong>交付：结构化内容、来源引用</strong></div>
+        <div class="card"><h3>场景三</h3><p>说明输入限制和需要联合测试的未知项。</p><strong>交付：解释文本、可保存草案</strong></div>
+      </div>
+      <div class="flow"><span>用户授权数据</span><b>→</b><span>服务端处理</span><b>→</b><span>返回结构化草案</span><b>→</b><strong>用户确认保存</strong></div>
+      <p class="note">边界说明：草案、模拟结果和真实联调结果使用不同标签，不混写。</p>
+      <div class="foot"><span>方案评审 · 接入要求</span><span>4 / 7</span></div>
+    </section>
+
+    <section class="slide" aria-label="第 5 页">
+      <header class="running"><img class="brand-dumate" src="assets/logos/dumate-logo-rgb-white-447x126.png" alt="百度搭子"><div class="running-right"><span>接入流程</span><img src="assets/logos/baidu-cloud-logo-rgba-408x103.png" alt="百度智能云"></div></header>
+      <h2>五步说明接入与责任边界</h2>
+      <p class="subtitle">步骤编号只用于真实流程，不用于装饰普通信息组。</p>
+      <div class="steps">
+        <div class="step"><span class="step-num">01</span><h3>创建应用</h3><p>完成企业认证、应用登记和回调配置。</p></div>
+        <div class="step"><span class="step-num">02</span><h3>用户授权</h3><p>按最小范围授权，Token 仅由服务端管理。</p></div>
+        <div class="step"><span class="step-num">03</span><h3>提供输入</h3><p>明确文件、字段、格式和脱敏要求。</p></div>
+        <div class="step"><span class="step-num">04</span><h3>任务处理</h3><p>记录任务状态、错误码和重试策略。</p></div>
+        <div class="step"><span class="step-num">05</span><h3>确认交付</h3><p>用户确认后保存，保留结果出处。</p></div>
+      </div>
+      <div class="summary">未完成的联调、审核和商务事项单独列为待确认项，不放入已完成能力。</div>
+      <div class="foot"><span>接入指引</span><span>5 / 7</span></div>
+    </section>
+
+    <section class="slide" aria-label="第 6 页">
+      <header class="running"><img class="brand-dumate" src="assets/logos/dumate-logo-rgb-white-447x126.png" alt="百度搭子"><div class="running-right"><span>效果示例</span><img src="assets/logos/baidu-cloud-logo-rgba-408x103.png" alt="百度智能云"></div></header>
+      <h2>桌面与手机实拍放在同一证据单元</h2>
+      <p class="subtitle"><span class="mock-label">本地模拟示例</span>　以下素材来自享做笔记本地 MVP，不代表真实服务联调结果。</p>
+      <div class="evidence-grid three">
+        <div class="evidence-item"><h3>知识诊断</h3><p>桌面主视图与手机辅助视图。</p><div class="evidence-pair"><img class="evidence-shot" src="assets/mvp/cross-note-diagnosis-desktop.png" alt="知识诊断桌面模拟"><img class="evidence-mobile" src="assets/mvp/cross-note-diagnosis-mobile.png" alt="知识诊断手机模拟"></div></div>
+        <div class="evidence-item"><h3>出题与批改</h3><p>同一画面比例，统一顶部裁切。</p><div class="evidence-pair"><img class="evidence-shot" src="assets/mvp/error-practice-and-grading-desktop.png" alt="出题与批改桌面模拟"><img class="evidence-mobile" src="assets/mvp/error-practice-and-grading-mobile.png" alt="出题与批改手机模拟"></div></div>
+        <div class="evidence-item"><h3>研究助手</h3><p>图注说明环境与结果性质。</p><div class="evidence-pair"><img class="evidence-shot" src="assets/mvp/research-assistant-desktop.png" alt="研究助手桌面模拟"><img class="evidence-mobile" src="assets/mvp/research-assistant-mobile.png" alt="研究助手手机模拟"></div></div>
+      </div>
+      <div class="foot"><span>本地 MVP · 模拟效果</span><span>6 / 7</span></div>
+    </section>
+
+    <section class="slide" aria-label="第 7 页">
+      <header class="running"><img class="brand-dumate" src="assets/logos/dumate-logo-rgb-white-447x126.png" alt="百度搭子"><div class="running-right"><span>评审确认</span><img src="assets/logos/baidu-cloud-logo-rgba-408x103.png" alt="百度智能云"></div></header>
+      <h2>收尾页只保留需要确认的决策</h2>
+      <p class="subtitle">每项都要能转成负责人、输入物和验收标准。</p>
+      <div class="decision-grid">
+        <div class="decision"><h3>一期范围</h3><p>确认首批场景、输入范围和明确排除项。</p></div>
+        <div class="decision"><h3>接口与部署</h3><p>确认工具清单、测试端点、鉴权和生产部署。</p></div>
+        <div class="decision"><h3>数据契约</h3><p>冻结字段、版本、出处和 Schema 校验。</p></div>
+        <div class="decision"><h3>授权与安全</h3><p>确认最小权限、留存删除、审计和紧急停用。</p></div>
+        <div class="decision"><h3>联调与验收</h3><p>确定典型用例、异常处理和质量门槛。</p></div>
+        <div class="decision"><h3>商务与发布</h3><p>将未确认的价格、资源和发布日程标为待确认。</p></div>
+      </div>
+      <div class="summary">评审通过后形成 POC 确认单：范围、数据契约、双方输入、验收用例、负责人和计划。</div>
+      <div class="foot"><span>方案评审 · 接入要求</span><span>7 / 7</span></div>
+    </section>
+
+    <nav class="nav" aria-label="翻页"><button type="button" id="prev" aria-label="上一页">←</button><button type="button" id="next" aria-label="下一页">→</button></nav>
+  </div>
+</main>
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const stage = document.getElementById('stage');
+  let index = 0;
+  const fromHash = Number(location.hash.slice(1));
+  if (Number.isInteger(fromHash) && fromHash >= 1 && fromHash <= slides.length) index = fromHash - 1;
+  function fit() { stage.style.setProperty('--deck-scale', Math.min(innerWidth / 1440, innerHeight / 810)); }
+  function render() {
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('on', i === index);
+      slide.setAttribute('aria-hidden', String(i !== index));
+    });
+  }
+  function show(next) {
+    index = (next + slides.length) % slides.length;
+    history.replaceState(null, '', '#' + (index + 1));
+    render();
+  }
+  fit(); render();
+  addEventListener('resize', fit);
+  document.getElementById('prev').addEventListener('click', () => show(index - 1));
+  document.getElementById('next').addEventListener('click', () => show(index + 1));
+  document.addEventListener('keydown', event => {
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(event.key)) { event.preventDefault(); show(index + 1); }
+    else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(event.key)) { event.preventDefault(); show(index - 1); }
+    else if (event.key === 'Home') { show(0); }
+    else if (event.key === 'End') { show(slides.length - 1); }
+  });
+</script>
+</body>
+</html>
