@@ -1,6 +1,6 @@
 # 官方方案 HTML 展示设计规范
 
-版本：1.0  
+版本：1.1
 整理日期：2026-12-23  
 基准方案：`../../touchnotes-agentapi-final-20261222.html`  
 适用场景：产品合作方案、客户评审、接入指引、阶段成果展示、官方产品能力介绍。
@@ -24,16 +24,19 @@
 touchnotes-official-deck/
 ├── DESIGN.md                 # 本规范
 ├── README.md                 # 最短使用路径
+├── CONTRIBUTING.md           # 批次、分支、脱敏与授权流程
 ├── tokens.css                # 色彩、排版、组件、演示与打印样式
 ├── starter.html              # 7 类常用页面的可编辑模板
-├── asset-gallery.html        # Logo 与全部素材的可视化案例库
+├── asset-gallery.html        # Logo 与首批素材的可视化案例库
+├── intake/                   # 本地原始素材接收区，raw/ 不进 Git
 ├── assets/
-│   ├── manifest.json         # 尺寸、格式、来源页、用途与 SHA-256
-│   ├── logos/                # 2 份 Logo 原始文件
-│   ├── official/             # 4 份官方产品与连接器素材
-│   └── mvp/                  # 5 组桌面与手机模拟素材，共 10 份
+│   ├── manifest.json         # 全部素材的统一索引与 SHA-256
+│   ├── logos/                # 跨期复用的品牌原始文件
+│   └── batches/              # YYYY-MM-project-phase 业务素材批次
 └── scripts/
-    └── package_deck.py       # 本地资源内嵌与交付前结构校验
+    ├── package_deck.py       # 单文件打包与结构校验
+    ├── register_assets.py    # 素材复制、去重与登记
+    └── validate_assets.py    # 文件覆盖、哈希与审核字段校验
 ```
 
 `starter.html` 是复用起点。基准客户方案保留原文，不用模板中的示例文案覆盖。
@@ -237,29 +240,41 @@ Logo 文件位于 `assets/logos/`，实际用法见 `asset-gallery.html`。
 
 ### 8.1 素材分类
 
-- `assets/official/`：官方产品、认证和连接器页面。图注写“官方素材”及具体性质。
-- `assets/mvp/`：本地产品模拟。不得写成线上实测或真实客户结果。
-- `assets/logos/`：品牌原始文件。不得用截图中的低清 Logo 替代正式源文件。
+- `assets/logos/`：跨期复用的品牌原始文件。不得用截图中的低清 Logo 替代正式源文件。
+- `assets/batches/YYYY-MM-project-phase/official/`：官方文档、产品和认证材料。
+- `product/`：已脱敏的真实产品界面。
+- `cases/`：业务案例的输入、过程与输出。
+- `user-input/`：客户或用户场景图片，真实素材必须脱敏并确认授权。
+- `api-evidence/`：API 请求、响应、任务状态和结果截图。
+- `mvp/`：本地模拟与 POC 页面，不得写成线上实测或真实客户结果。
+
+每个批次使用独立目录，旧图不覆盖。长期分类由目录承担，Git 分支只承担当期评审流程。详细操作见 `CONTRIBUTING.md`。
 
 ### 8.2 文件与元数据
 
-新增素材时同步更新 `assets/manifest.json`：
+新增素材统一使用 `scripts/register_assets.py`，由脚本复制文件、计算哈希并更新 `assets/manifest.json`。每条记录至少包含：
 
 ```json
 {
-  "file": "assets/official/example.png",
+  "file": "assets/batches/2026-12-project-phase/api-evidence/example.png",
+  "batch": "2026-12-project-phase",
+  "category": "api-evidence",
   "format": "png",
   "width": 2000,
   "height": 1235,
   "bytes": 123456,
   "sha256": "文件实际哈希",
-  "source_deck": "来源文件",
-  "source_usage": [{"slide": 7, "alt": "图片替代文本", "line": 123}],
-  "provenance": "来源与使用权限说明"
+  "source": "来源说明，不写本地绝对路径或个人姓名",
+  "alt": "图片替代文本",
+  "truth_status": "real-sanitized",
+  "privacy_status": "reviewed",
+  "rights_status": "client-authorized",
+  "related_api": "multimodal",
+  "tags": ["案例01", "响应结果"]
 }
 ```
 
-保留原始文件，不通过重复截图或 JPEG 转码降低清晰度。产品实拍图优先 PNG，官方提供 JPEG 时保持 JPEG。
+保留原始编码，不通过重复截图或 JPEG 转码降低清晰度。产品实拍图优先 PNG，照片优先 JPEG，官方提供 JPEG 时保持 JPEG。完全相同的文件只存一份，变化版本另存并登记。
 
 ### 8.3 替代文本
 
@@ -267,7 +282,7 @@ Logo 文件位于 `assets/logos/`，实际用法见 `asset-gallery.html`。
 
 ### 8.4 数据与隐私
 
-素材入库前检查账号名、头像、邮箱、手机号、Token、文件路径、客户数据和未公开报价。需要脱敏时保留原始受控文件，对外库只放处理后的版本，并记录处理状态。
+素材入库前检查账号名、头像、邮箱、手机号、Token、文件路径、客户数据和未公开报价。原始未审核文件只放本地 `intake/raw/`，该目录被 Git 忽略。真实用户图片完成脱敏并确认授权后才登记，仓库只保留审核后的版本。私有仓库不等于获得对外使用权。
 
 ## 9. 内容写作规范
 
@@ -345,7 +360,7 @@ macOS Chrome 示例：
 1. 复制整个 `touchnotes-official-deck` 目录，保持素材相对路径。
 2. 在 `starter.html` 替换标题、正文和页脚总页数。
 3. 只保留需要的页面组件，删除多余 `.slide`。
-4. 替换素材并更新 `assets/manifest.json` 与素材状态说明。
+4. 使用 `scripts/register_assets.py` 登记素材，补充批次说明和素材状态。
 5. 需要新增颜色、字号或组件时先修改 `tokens.css`，不在多个页面复制覆盖样式。
 6. 按实际顺序重排页码，设置正确的封面日期。
 7. 运行打包脚本生成单文件 HTML。
